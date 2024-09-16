@@ -2,7 +2,9 @@
 * Snake Co-op Game
 
 # Team:
-*
+* Alberto Marmolejo-Daher
+* Mallory Guerdet-Schuster
+
 # Project Objective
 * *[Briefly describe the goal of the project. Could you tell me what problem you are trying to solve or what functional you hope to achieve?]*
 
